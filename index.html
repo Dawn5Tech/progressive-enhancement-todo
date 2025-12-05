@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Progressive Enhancement To-Do App</title>
+
+  <!-- CSS enhancement (optional but recommended) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <h1>My Task List</h1>
+
+  <!-- Core functionality: adding tasks (basic HTML form) -->
+  <form method="POST" action="/submit" id="todo-form">
+    <label for="task">Add a Task:</label>
+    <input type="text" id="task" name="task" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <!-- List of tasks -->
+  <ul id="task-list">
+    <li>Example task</li>
+  </ul>
+
+  <!-- JS enhancement (only loaded if supported) -->
+  <script src="app.js"></script>
+</body>
+</html>

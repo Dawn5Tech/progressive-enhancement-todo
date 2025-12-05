@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  /* Better styled form */
+  form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  
+  input {
+    flex: 1;
+    padding: 10px;
+  }
+  
+  button {
+    padding: 10px 20px;
+    background: #0077cc;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #005fa3;
+  }
+  
+  /* Enhanced task list styling */
+  #task-list li {
+    padding: 8px 12px;
+    border: 1px solid #ddd;
+    margin-bottom: 5px;
+    border-radius: 4px;
+  }
+  
+  /* Extra enhancement for modern browsers */
+  @supports (box-shadow: 2px 2px 5px gray) {
+    #task-list li {
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.15);
+    }
+  }
